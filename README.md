@@ -1,6 +1,6 @@
 # Hi there, I'm [Afonso](https://github.com/afonsob05)! 👋
 
-**`Bsc in Computer Science, 3rd Year`**
+**`Msc in Computer Science, 1st Year`**
 
 ##
 ## About Me
@@ -10,7 +10,6 @@ I have been interested in videogames and tech since a young age, but my coding j
 </p>
 Since entering college, the tech world has unveiled a lot of challenges I have yet to overcome, but I'm always up for learning new things!!
 </p>
-Currently working on PokéRogue for my Bachelor's final project!
 
 You can contact me through:
 -  [My linkedIn](https://www.linkedin.com/in/afonsob05/);
