@@ -48,6 +48,5 @@ You can contact me through:
 #
 
 ## GitHub Stats
-[![GitHub stats-Dark](https://github-readme-stats.vercel.app/api?username=afonsob05&show&hide_border=true&show_icons=true&theme=github_dark#gh-dark-mode-only)](https://github.com/anuraghazra/github-readme-stats#gh-dark-mode-only)
-[![GitHub stats-Light](https://github-readme-stats.vercel.app/api?username=afonsob05&show_icons=true&theme=default#gh-light-mode-only)](https://github.com/anuraghazra/github-readme-stats#gh-light-mode-only)
+[![GitHub stats-Dark](https://github-readme-stats-extended.vercel.app/api?username=afonsob05&show&hide_border=true&show_icons=true&theme=github_dark#gh-dark-mode-only)](https://github.com/anuraghazra/github-readme-stats#gh-dark-mode-only)
 #
