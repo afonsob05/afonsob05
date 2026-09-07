@@ -32,9 +32,9 @@ You can contact me through:
 <img width="40px" height="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" />
 </p>
 
-### Current Operative System for Work(changes every now and then)
+### Current Operative System for Work
 <p align='left'>
-<img width="40px" height="40px" src="https://github.com/user-attachments/assets/7d7f6756-a90e-406e-a169-3d35eaa602ca" />
+<img width="50px" height="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/archlinux/archlinux-original.svg" />
 </p>
 
 #### Pieces of software I use/know how to :)
