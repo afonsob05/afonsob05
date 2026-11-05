@@ -1,9 +1,3 @@
-### About Me
-CompSci Major 1st year @ Instituto Superior Técnico, in Portugal 🇵🇹
-</p>
-
-#
-
 #### Langagues I speak
 - Portuguese & English (both fluent)
 - Spanish (a bit scuffed)
