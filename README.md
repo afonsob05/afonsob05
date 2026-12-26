@@ -15,6 +15,6 @@ I use Arch btw
 
   <img src="https://github-readme-stats.vercel.app/api?username=afonsob05&show_icons=true&theme=tokyonight&icon_color=fff&count_private=true" alt="GitHub Stats">
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=afonsob05&layout=compact&theme=tokyonight&icon_color=fff&count_private=false" alt="Top Languages">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=afonsob05&layout=compact&theme=tokyonight&icon_color=fff&count_private=true" alt="Top Languages">
 
 </div>
